@@ -18,6 +18,7 @@ SELECT
 	seller_id,
 	RANK() OVER (
 	PARTITION BY category
-	ORDER BY total_sales DESC) AS ranking
+	ORDER BY total_sales DESC) AS ranking,
+	total_sales
 FROM category_sales
 WHERE category IS NOT NULL;
