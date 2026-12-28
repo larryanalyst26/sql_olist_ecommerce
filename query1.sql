@@ -11,7 +11,8 @@ ON i.field3 = p.field1
 JOIN olist_orders_dataset o
 ON i.field1 = o.field1
 WHERE o.field3 = 'delivered'
-GROUP BY p.field2, i.field4)
+GROUP BY p.field2, i.field4
+)
 SELECT
 	category,
 	seller_id,
